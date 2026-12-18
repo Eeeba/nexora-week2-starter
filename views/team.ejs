@@ -1,0 +1,48 @@
+<%- include("partials/header") %>
+
+<p>
+    Current leadership directory:
+    <strong><%= employees.length %> employees</strong>
+</p>
+
+
+        <h1><%= pageTitle %></h1>
+
+        <p><strong><%= departmentMessage %></strong></p>
+
+<div class="team-grid">
+
+    <% employees.forEach((employee) => { %>
+
+        <section class="team-member">
+
+            <img
+                src="<%= employee.image %>"
+                alt="<%= employee.name %>"
+            >
+
+            <h2><%= employee.name %></h2>
+
+            <p class="title">
+                <%= employee.title %>
+            </p>
+
+            <p><%= employee.description %></p>
+
+        </section>
+
+    <% }); %>
+
+</div>
+
+            <h2><strong><%= managementName %></strong></h2>
+
+            <p><em>"<%= managementMessage %>"</em></p>
+
+            <p>
+                Aligning strategic outcomes with other
+                strategically aligned outcomes.
+            </p>
+        </section>
+
+<%- include("partials/footer") %>
